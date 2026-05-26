@@ -1,0 +1,33 @@
+code: core
+name: "BMad Core Module"
+description: "跨模块共享的核心工具集"
+
+header: "BMad 核心配置"
+subheader: "配置 BMad 安装的核心设置。\n这些设置将应用于所有已安装的 BMad 技能、工作流和 Agent。"
+
+user_name:
+  prompt: "Agent 应该怎么称呼你？（使用你的名字或团队名称）"
+  scope: user
+  default: "BMad"
+  result: "{value}"
+
+project_name:
+  prompt: "你的项目叫什么名字？"
+  default: "{directory_name}"
+  result: "{value}"
+
+communication_language:
+  prompt: "Agent 与你交流时应使用什么语言？"
+  scope: user
+  default: "Chinese"
+  result: "{value}"
+
+document_output_language:
+  prompt: "文档输出的首选语言？"
+  default: "Chinese"
+  result: "{value}"
+
+output_folder:
+  prompt: "输出文件应保存到哪里？"
+  default: "_bmad-output"
+  result: "{project-root}/{value}"
